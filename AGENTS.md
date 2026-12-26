@@ -59,6 +59,7 @@ Never report a check as passed unless it was actually performed. Distinguish PAS
 - Do not push directly to `main` without user approval.
 - Submit changes for review through a Pull Request before integration.
 - Do not merge or change GitHub Pages settings without user approval.
-- Task-specific restrictions apply: STEP 7-C permits only the five specified Markdown files and prohibits commits, pushes, Pull Requests, merges, and website implementation.
+- The STEP 7-C prohibition on commits, pushes, Pull Requests, and merges was a temporary restriction limited to initial documentation authoring and validation. Once the user approves documentation registration, commits, development-branch pushes, and documentation-only Pull Request creation are permitted within the approved scope; merging still requires user approval.
+- In subsequent development stages, apply that stage's approved task scope. Do not exceed the approved scope or advance automatically to the next stage.
 - At completion, report changed files, validation results, discovered problems, and remaining tasks.
 - Do not advance automatically from STEP 7-C to STEP 7-D. Continue only after user review and approval.

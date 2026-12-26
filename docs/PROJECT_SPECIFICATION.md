@@ -25,7 +25,7 @@
 
 The appointment and affiliation above are supplied project design baselines. Compare them with official institutional records before publishing them as current facts. This document records requirements; it does not claim deployment settings, academic facts, or planned functionality have been independently verified.
 
-STEP 7-C creates only `AGENTS.md` and the four specifications in `docs/`. It does not implement website pages, scripts, styles, data, images, or deployment changes. Keep the existing `index.html` and `README.md` unchanged. Do not install packages, change Cloud/network settings, delete existing files, commit, push, open a Pull Request, or merge during this step. Do not advance to STEP 7-D without user review and approval.
+The initial STEP 7-C documentation authoring and validation scope was limited to `AGENTS.md` and the four specifications in `docs/`, with no website implementation, changes to existing `index.html` or `README.md`, package installation, Cloud/network setting changes, or deletion of existing files. Its prohibition on commits, pushes, Pull Requests, and merges was temporary and limited to that initial authoring and validation process. Once the user approves documentation registration, commits, development-branch pushes, and documentation-only Pull Request creation are permitted within the approved scope; merging still requires user approval. In subsequent development stages, apply that stage's approved task scope. Do not exceed the approved scope or advance automatically to the next stage, including STEP 7-D, without user review and approval.
 
 ## 2. Project objectives
 
@@ -192,4 +192,4 @@ These priorities specify future work only. Do not implement them during the docu
 
 ## 10. Development governance
 
-Follow [AGENTS.md](../AGENTS.md) for validation, scope control, and Git policy. Base development on `main`, use an isolated development workspace/branch, and review changes through a Pull Request before integration. Direct pushes to `main`, merges, and GitHub Pages setting changes require user approval. STEP 7-C prohibits all commit, push, Pull Request, and merge operations.
+Follow [AGENTS.md](../AGENTS.md) for validation, scope control, and Git policy. Base development on `main`, use an isolated development workspace/branch, and review changes through a Pull Request before integration. Direct pushes to `main`, merges, and GitHub Pages setting changes require user approval. The temporary STEP 7-C restrictions applied only to initial documentation authoring and validation. After user approval of documentation registration, commits, development-branch pushes, and documentation-only Pull Request creation are permitted within the approved scope. Apply each subsequent stage's approved scope and do not advance automatically to the next stage.
